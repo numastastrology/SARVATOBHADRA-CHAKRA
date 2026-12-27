@@ -241,5 +241,49 @@
             "Rahu": "Magha (Magam)",
             "Ketu": "Shatabhisha (Sathayam)"
         }
+    },
+    {
+        "name": "GANESH BABU",
+        "dob": "1982-10-01",
+        "tob": "07:00:00",
+        "pob": "CHENNAI",
+        "gender": "Male",
+        "nakshatra": "Shatabhisha (Sathayam)",
+        "lagna": "Chitra (Chithirai)",
+        "pada": 4,
+        "rasi": "Aquarius (Kumbam)",
+        "tithi": "Shukla Trayodashi (Valarpirai Trayodasi)",
+        "dasha": "Mercury (Budha)",
+        "bhukti": "Moon (Chandra)",
+        "alphabet": "G",
+        "focus_areas": [
+            "Weekly Luck Factor",
+            "Monthly Luck Factor",
+            "Yearly Luck Factor",
+            "Daily Luck Factor",
+            "Personal Life & Relationships",
+            "Career & Professional Growth",
+            "Finance & Wealth",
+            "Health & Well-being",
+            "Foreign Connections",
+            "Job vs Business (Suitability)",
+            "Travel & Relocation",
+            "Spiritual & Metaphysical Growth",
+            "Event Forecasting",
+            "Education",
+            "Children"
+        ],
+        "valid_till": "2027-06-27",
+        "birth_planets": {
+            "Lagna": "Chitra (Chithirai)",
+            "Sun": "Hasta (Hastam)",
+            "Mars": "Anuradha (Anusham)",
+            "Merc": "Hasta (Hastam)",
+            "Jup": "Swati (Swathi)",
+            "Ven": "Uttara Phalguni (Uthiram)",
+            "Sat": "Chitra (Chithirai)",
+            "Rahu": "Ardra (Thiruvathirai)",
+            "Ketu": "Purva Ashadha (Pooradam)"
+        }
     }
 ]
